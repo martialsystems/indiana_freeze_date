@@ -1,0 +1,2335 @@
+{
+  "stage": "C",
+  "fixture": false,
+  "question": "Does last year's first/last 32 \u00b0F date beat the 1991-2020 median date at held-out Indiana GHCND cores?",
+  "source": "live",
+  "n_rows": 797,
+  "n_stations": 5,
+  "units": "days",
+  "threshold_f": 32.0,
+  "element": "TMIN",
+  "p_sfha_feature": false,
+  "hand_feature": false,
+  "nora_q": false,
+  "nwm_file": false,
+  "snow_as_tmin": false,
+  "prcp_as_tmin": false,
+  "page_in_scope": false,
+  "last_year_beats_median": false,
+  "last_year_loses_both": true,
+  "north_note": "Last year wins at South Bend on at least one target; Evansville stays with the median. That north split is kept, not averaged away.",
+  "figures": [
+    "scatter.png",
+    "mae_bars.png"
+  ],
+  "used_optional": "USW00004846",
+  "holes": [
+    {
+      "station_id": "USW00014848",
+      "incomplete": [
+        {
+          "target": "first_fall",
+          "year": 1893,
+          "complete_frac": 0.2540983606557377
+        },
+        {
+          "target": "first_fall",
+          "year": 1921,
+          "complete_frac": 0.7377049180327869
+        },
+        {
+          "target": "last_spring",
+          "year": 1905,
+          "complete_frac": 0.7947019867549668
+        },
+        {
+          "target": "last_spring",
+          "year": 1923,
+          "complete_frac": 0.7947019867549668
+        },
+        {
+          "target": "last_spring",
+          "year": 1938,
+          "complete_frac": 0.7947019867549668
+        },
+        {
+          "target": "last_spring",
+          "year": 1940,
+          "complete_frac": 0.6052631578947368
+        }
+      ],
+      "no_freeze": []
+    },
+    {
+      "station_id": "USW00014827",
+      "incomplete": [
+        {
+          "target": "first_fall",
+          "year": 1940,
+          "complete_frac": 0.7459016393442623
+        }
+      ],
+      "no_freeze": []
+    },
+    {
+      "station_id": "USW00093819",
+      "incomplete": [],
+      "no_freeze": []
+    },
+    {
+      "station_id": "USW00093817",
+      "incomplete": [],
+      "no_freeze": []
+    },
+    {
+      "station_id": "USW00004846",
+      "incomplete": [
+        {
+          "target": "first_fall",
+          "year": 1997,
+          "complete_frac": 0.2540983606557377
+        }
+      ],
+      "no_freeze": [],
+      "train_n": {
+        "first_fall": 21,
+        "last_spring": 22
+      },
+      "dropped": false
+    },
+    {
+      "station_id": "USC00125604",
+      "incomplete": [],
+      "no_freeze": [],
+      "train_n": {
+        "first_fall": 0,
+        "last_spring": 0
+      },
+      "dropped": true,
+      "reason": "TMIN thin"
+    },
+    {
+      "station_id": "USC00124837",
+      "incomplete": [
+        {
+          "target": "first_fall",
+          "year": 1969,
+          "complete_frac": 0.7377049180327869
+        },
+        {
+          "target": "last_spring",
+          "year": 1897,
+          "complete_frac": 0.40397350993377484
+        },
+        {
+          "target": "last_spring",
+          "year": 1901,
+          "complete_frac": 0.3841059602649007
+        },
+        {
+          "target": "last_spring",
+          "year": 1948,
+          "complete_frac": 0.39473684210526316
+        },
+        {
+          "target": "last_spring",
+          "year": 1970,
+          "complete_frac": 0.7814569536423841
+        },
+        {
+          "target": "last_spring",
+          "year": 2003,
+          "complete_frac": 0.5960264900662252
+        },
+        {
+          "target": "last_spring",
+          "year": 2006,
+          "complete_frac": 0.5960264900662252
+        },
+        {
+          "target": "last_spring",
+          "year": 2007,
+          "complete_frac": 0.7947019867549668
+        }
+      ],
+      "no_freeze": [],
+      "train_n": {
+        "first_fall": 28,
+        "last_spring": 26
+      },
+      "dropped": true,
+      "reason": "already using USW00004846"
+    }
+  ],
+  "n_kept": 797,
+  "n_dropped_incomplete": 0,
+  "n_train": 271,
+  "n_holdout": 60,
+  "n_confirm": 10,
+  "n_skipped_no_last_year": 0,
+  "holdout_cores": {
+    "by_target": {
+      "first_fall": {
+        "median": {
+          "n": 24,
+          "mae_days": 8.75,
+          "rmse_days": 11.460075625114056,
+          "bias_days": -5.916666666666667
+        },
+        "last_year": {
+          "n": 24,
+          "mae_days": 11.666666666666666,
+          "rmse_days": 13.241349377360804,
+          "bias_days": -3.25
+        },
+        "n_last_year_beats": 7,
+        "n": 24
+      },
+      "last_spring": {
+        "median": {
+          "n": 24,
+          "mae_days": 8.208333333333334,
+          "rmse_days": 10.553435459602717,
+          "bias_days": -4.958333333333333
+        },
+        "last_year": {
+          "n": 24,
+          "mae_days": 11.375,
+          "rmse_days": 15.675086389979908,
+          "bias_days": -0.7916666666666666
+        },
+        "n_last_year_beats": 10,
+        "n": 24
+      }
+    },
+    "by_station": {
+      "USW00014827": {
+        "name": "FT WAYNE INTL AP",
+        "station_id": "USW00014827",
+        "first_fall": {
+          "median": {
+            "n": 6,
+            "mae_days": 5.333333333333333,
+            "rmse_days": 6.377042156569663,
+            "bias_days": 0.0
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 10.0,
+            "rmse_days": 11.460075625114056,
+            "bias_days": 0.0
+          },
+          "n_last_year_beats": 1,
+          "n": 6
+        },
+        "last_spring": {
+          "median": {
+            "n": 6,
+            "mae_days": 6.333333333333333,
+            "rmse_days": 8.524474568362947,
+            "bias_days": -4.0
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 11.0,
+            "rmse_days": 17.72004514666935,
+            "bias_days": -2.6666666666666665
+          },
+          "n_last_year_beats": 1,
+          "n": 6
+        }
+      },
+      "USW00014848": {
+        "name": "S BEND AP",
+        "station_id": "USW00014848",
+        "first_fall": {
+          "median": {
+            "n": 6,
+            "mae_days": 8.666666666666666,
+            "rmse_days": 10.03327796219494,
+            "bias_days": -8.333333333333334
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 10.5,
+            "rmse_days": 11.481869766433224,
+            "bias_days": -1.8333333333333333
+          },
+          "n_last_year_beats": 2,
+          "n": 6
+        },
+        "last_spring": {
+          "median": {
+            "n": 6,
+            "mae_days": 7.166666666666667,
+            "rmse_days": 9.137833441248533,
+            "bias_days": -1.5
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 7.0,
+            "rmse_days": 8.925618559330589,
+            "bias_days": 2.0
+          },
+          "n_last_year_beats": 4,
+          "n": 6
+        }
+      },
+      "USW00093817": {
+        "name": "EVANSVILLE RGNL AP",
+        "station_id": "USW00093817",
+        "first_fall": {
+          "median": {
+            "n": 6,
+            "mae_days": 9.666666666666666,
+            "rmse_days": 13.354150416006753,
+            "bias_days": -7.0
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 11.0,
+            "rmse_days": 13.844373104863458,
+            "bias_days": -6.0
+          },
+          "n_last_year_beats": 3,
+          "n": 6
+        },
+        "last_spring": {
+          "median": {
+            "n": 6,
+            "mae_days": 9.166666666666666,
+            "rmse_days": 11.782755761422425,
+            "bias_days": -8.5
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 13.5,
+            "rmse_days": 15.465014279549393,
+            "bias_days": -1.1666666666666667
+          },
+          "n_last_year_beats": 2,
+          "n": 6
+        }
+      },
+      "USW00093819": {
+        "name": "INDIANAPOLIS",
+        "station_id": "USW00093819",
+        "first_fall": {
+          "median": {
+            "n": 6,
+            "mae_days": 11.333333333333334,
+            "rmse_days": 14.341083176199302,
+            "bias_days": -8.333333333333334
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 15.166666666666666,
+            "rmse_days": 15.700318468107582,
+            "bias_days": -5.166666666666667
+          },
+          "n_last_year_beats": 1,
+          "n": 6
+        },
+        "last_spring": {
+          "median": {
+            "n": 6,
+            "mae_days": 10.166666666666666,
+            "rmse_days": 12.267844146385297,
+            "bias_days": -5.833333333333333
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 14.0,
+            "rmse_days": 18.708286933869708,
+            "bias_days": -1.3333333333333333
+          },
+          "n_last_year_beats": 3,
+          "n": 6
+        }
+      }
+    },
+    "last_year_beats_both": false,
+    "last_year_loses_both": true,
+    "n": 48
+  },
+  "holdout_all": {
+    "by_target": {
+      "first_fall": {
+        "median": {
+          "n": 30,
+          "mae_days": 8.133333333333333,
+          "rmse_days": 10.595596569644707,
+          "bias_days": -4.6
+        },
+        "last_year": {
+          "n": 30,
+          "mae_days": 11.233333333333333,
+          "rmse_days": 12.820556410182308,
+          "bias_days": -2.6333333333333333
+        },
+        "n_last_year_beats": 9,
+        "n": 30
+      },
+      "last_spring": {
+        "median": {
+          "n": 30,
+          "mae_days": 7.733333333333333,
+          "rmse_days": 10.076375009562383,
+          "bias_days": -5.133333333333334
+        },
+        "last_year": {
+          "n": 30,
+          "mae_days": 11.233333333333333,
+          "rmse_days": 15.982281856272381,
+          "bias_days": -1.5
+        },
+        "n_last_year_beats": 13,
+        "n": 30
+      }
+    },
+    "by_station": {
+      "USW00004846": {
+        "name": "VALPARAISO PORTER CO MUNI AP",
+        "station_id": "USW00004846",
+        "first_fall": {
+          "median": {
+            "n": 6,
+            "mae_days": 5.666666666666667,
+            "rmse_days": 6.0,
+            "bias_days": 0.6666666666666666
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 9.5,
+            "rmse_days": 10.977249200050075,
+            "bias_days": -0.16666666666666666
+          },
+          "n_last_year_beats": 2,
+          "n": 6
+        },
+        "last_spring": {
+          "median": {
+            "n": 6,
+            "mae_days": 5.833333333333333,
+            "rmse_days": 7.884584115009914,
+            "bias_days": -5.833333333333333
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 10.666666666666666,
+            "rmse_days": 17.15614564327703,
+            "bias_days": -4.333333333333333
+          },
+          "n_last_year_beats": 3,
+          "n": 6
+        }
+      },
+      "USW00014827": {
+        "name": "FT WAYNE INTL AP",
+        "station_id": "USW00014827",
+        "first_fall": {
+          "median": {
+            "n": 6,
+            "mae_days": 5.333333333333333,
+            "rmse_days": 6.377042156569663,
+            "bias_days": 0.0
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 10.0,
+            "rmse_days": 11.460075625114056,
+            "bias_days": 0.0
+          },
+          "n_last_year_beats": 1,
+          "n": 6
+        },
+        "last_spring": {
+          "median": {
+            "n": 6,
+            "mae_days": 6.333333333333333,
+            "rmse_days": 8.524474568362947,
+            "bias_days": -4.0
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 11.0,
+            "rmse_days": 17.72004514666935,
+            "bias_days": -2.6666666666666665
+          },
+          "n_last_year_beats": 1,
+          "n": 6
+        }
+      },
+      "USW00014848": {
+        "name": "S BEND AP",
+        "station_id": "USW00014848",
+        "first_fall": {
+          "median": {
+            "n": 6,
+            "mae_days": 8.666666666666666,
+            "rmse_days": 10.03327796219494,
+            "bias_days": -8.333333333333334
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 10.5,
+            "rmse_days": 11.481869766433224,
+            "bias_days": -1.8333333333333333
+          },
+          "n_last_year_beats": 2,
+          "n": 6
+        },
+        "last_spring": {
+          "median": {
+            "n": 6,
+            "mae_days": 7.166666666666667,
+            "rmse_days": 9.137833441248533,
+            "bias_days": -1.5
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 7.0,
+            "rmse_days": 8.925618559330589,
+            "bias_days": 2.0
+          },
+          "n_last_year_beats": 4,
+          "n": 6
+        }
+      },
+      "USW00093817": {
+        "name": "EVANSVILLE RGNL AP",
+        "station_id": "USW00093817",
+        "first_fall": {
+          "median": {
+            "n": 6,
+            "mae_days": 9.666666666666666,
+            "rmse_days": 13.354150416006753,
+            "bias_days": -7.0
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 11.0,
+            "rmse_days": 13.844373104863458,
+            "bias_days": -6.0
+          },
+          "n_last_year_beats": 3,
+          "n": 6
+        },
+        "last_spring": {
+          "median": {
+            "n": 6,
+            "mae_days": 9.166666666666666,
+            "rmse_days": 11.782755761422425,
+            "bias_days": -8.5
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 13.5,
+            "rmse_days": 15.465014279549393,
+            "bias_days": -1.1666666666666667
+          },
+          "n_last_year_beats": 2,
+          "n": 6
+        }
+      },
+      "USW00093819": {
+        "name": "INDIANAPOLIS",
+        "station_id": "USW00093819",
+        "first_fall": {
+          "median": {
+            "n": 6,
+            "mae_days": 11.333333333333334,
+            "rmse_days": 14.341083176199302,
+            "bias_days": -8.333333333333334
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 15.166666666666666,
+            "rmse_days": 15.700318468107582,
+            "bias_days": -5.166666666666667
+          },
+          "n_last_year_beats": 1,
+          "n": 6
+        },
+        "last_spring": {
+          "median": {
+            "n": 6,
+            "mae_days": 10.166666666666666,
+            "rmse_days": 12.267844146385297,
+            "bias_days": -5.833333333333333
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 14.0,
+            "rmse_days": 18.708286933869708,
+            "bias_days": -1.3333333333333333
+          },
+          "n_last_year_beats": 3,
+          "n": 6
+        }
+      }
+    },
+    "last_year_beats_both": false,
+    "last_year_loses_both": true,
+    "n": 60
+  },
+  "holdout_north": {
+    "by_target": {
+      "first_fall": {
+        "median": {
+          "n": 12,
+          "mae_days": 7.166666666666667,
+          "rmse_days": 8.266397845091497,
+          "bias_days": -3.8333333333333335
+        },
+        "last_year": {
+          "n": 12,
+          "mae_days": 10.0,
+          "rmse_days": 11.232393630329497,
+          "bias_days": -1.0
+        },
+        "n_last_year_beats": 4,
+        "n": 12
+      },
+      "last_spring": {
+        "median": {
+          "n": 12,
+          "mae_days": 6.5,
+          "rmse_days": 8.534244742994739,
+          "bias_days": -3.6666666666666665
+        },
+        "last_year": {
+          "n": 12,
+          "mae_days": 8.833333333333334,
+          "rmse_days": 13.674794331177344,
+          "bias_days": -1.1666666666666667
+        },
+        "n_last_year_beats": 7,
+        "n": 12
+      }
+    },
+    "by_station": {
+      "USW00004846": {
+        "name": "VALPARAISO PORTER CO MUNI AP",
+        "station_id": "USW00004846",
+        "first_fall": {
+          "median": {
+            "n": 6,
+            "mae_days": 5.666666666666667,
+            "rmse_days": 6.0,
+            "bias_days": 0.6666666666666666
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 9.5,
+            "rmse_days": 10.977249200050075,
+            "bias_days": -0.16666666666666666
+          },
+          "n_last_year_beats": 2,
+          "n": 6
+        },
+        "last_spring": {
+          "median": {
+            "n": 6,
+            "mae_days": 5.833333333333333,
+            "rmse_days": 7.884584115009914,
+            "bias_days": -5.833333333333333
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 10.666666666666666,
+            "rmse_days": 17.15614564327703,
+            "bias_days": -4.333333333333333
+          },
+          "n_last_year_beats": 3,
+          "n": 6
+        }
+      },
+      "USW00014848": {
+        "name": "S BEND AP",
+        "station_id": "USW00014848",
+        "first_fall": {
+          "median": {
+            "n": 6,
+            "mae_days": 8.666666666666666,
+            "rmse_days": 10.03327796219494,
+            "bias_days": -8.333333333333334
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 10.5,
+            "rmse_days": 11.481869766433224,
+            "bias_days": -1.8333333333333333
+          },
+          "n_last_year_beats": 2,
+          "n": 6
+        },
+        "last_spring": {
+          "median": {
+            "n": 6,
+            "mae_days": 7.166666666666667,
+            "rmse_days": 9.137833441248533,
+            "bias_days": -1.5
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 7.0,
+            "rmse_days": 8.925618559330589,
+            "bias_days": 2.0
+          },
+          "n_last_year_beats": 4,
+          "n": 6
+        }
+      }
+    },
+    "last_year_beats_both": false,
+    "last_year_loses_both": true,
+    "n": 24
+  },
+  "holdout_south": {
+    "by_target": {
+      "first_fall": {
+        "median": {
+          "n": 6,
+          "mae_days": 9.666666666666666,
+          "rmse_days": 13.354150416006753,
+          "bias_days": -7.0
+        },
+        "last_year": {
+          "n": 6,
+          "mae_days": 11.0,
+          "rmse_days": 13.844373104863458,
+          "bias_days": -6.0
+        },
+        "n_last_year_beats": 3,
+        "n": 6
+      },
+      "last_spring": {
+        "median": {
+          "n": 6,
+          "mae_days": 9.166666666666666,
+          "rmse_days": 11.782755761422425,
+          "bias_days": -8.5
+        },
+        "last_year": {
+          "n": 6,
+          "mae_days": 13.5,
+          "rmse_days": 15.465014279549393,
+          "bias_days": -1.1666666666666667
+        },
+        "n_last_year_beats": 2,
+        "n": 6
+      }
+    },
+    "by_station": {
+      "USW00093817": {
+        "name": "EVANSVILLE RGNL AP",
+        "station_id": "USW00093817",
+        "first_fall": {
+          "median": {
+            "n": 6,
+            "mae_days": 9.666666666666666,
+            "rmse_days": 13.354150416006753,
+            "bias_days": -7.0
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 11.0,
+            "rmse_days": 13.844373104863458,
+            "bias_days": -6.0
+          },
+          "n_last_year_beats": 3,
+          "n": 6
+        },
+        "last_spring": {
+          "median": {
+            "n": 6,
+            "mae_days": 9.166666666666666,
+            "rmse_days": 11.782755761422425,
+            "bias_days": -8.5
+          },
+          "last_year": {
+            "n": 6,
+            "mae_days": 13.5,
+            "rmse_days": 15.465014279549393,
+            "bias_days": -1.1666666666666667
+          },
+          "n_last_year_beats": 2,
+          "n": 6
+        }
+      }
+    },
+    "last_year_beats_both": false,
+    "last_year_loses_both": true,
+    "n": 12
+  },
+  "confirm": {
+    "by_target": {
+      "first_fall": {
+        "median": {
+          "n": 4,
+          "mae_days": 7.25,
+          "rmse_days": 8.231038816577165,
+          "bias_days": -7.25
+        },
+        "last_year": {
+          "n": 4,
+          "mae_days": 14.0,
+          "rmse_days": 16.926310879810757,
+          "bias_days": 10.0
+        },
+        "n_last_year_beats": 1,
+        "n": 4
+      },
+      "last_spring": {
+        "median": {
+          "n": 4,
+          "mae_days": 11.75,
+          "rmse_days": 13.162446581088183,
+          "bias_days": 5.75
+        },
+        "last_year": {
+          "n": 4,
+          "mae_days": 16.0,
+          "rmse_days": 16.32482771731451,
+          "bias_days": 0.5
+        },
+        "n_last_year_beats": 1,
+        "n": 4
+      }
+    },
+    "by_station": {
+      "USW00014827": {
+        "name": "FT WAYNE INTL AP",
+        "station_id": "USW00014827",
+        "first_fall": {
+          "median": {
+            "n": 1,
+            "mae_days": 7.0,
+            "rmse_days": 7.0,
+            "bias_days": -7.0
+          },
+          "last_year": {
+            "n": 1,
+            "mae_days": 8.0,
+            "rmse_days": 8.0,
+            "bias_days": -8.0
+          },
+          "n_last_year_beats": 0,
+          "n": 1
+        },
+        "last_spring": {
+          "median": {
+            "n": 1,
+            "mae_days": 8.0,
+            "rmse_days": 8.0,
+            "bias_days": -8.0
+          },
+          "last_year": {
+            "n": 1,
+            "mae_days": 15.0,
+            "rmse_days": 15.0,
+            "bias_days": -15.0
+          },
+          "n_last_year_beats": 0,
+          "n": 1
+        }
+      },
+      "USW00014848": {
+        "name": "S BEND AP",
+        "station_id": "USW00014848",
+        "first_fall": {
+          "median": {
+            "n": 1,
+            "mae_days": 7.0,
+            "rmse_days": 7.0,
+            "bias_days": -7.0
+          },
+          "last_year": {
+            "n": 1,
+            "mae_days": 3.0,
+            "rmse_days": 3.0,
+            "bias_days": 3.0
+          },
+          "n_last_year_beats": 1,
+          "n": 1
+        },
+        "last_spring": {
+          "median": {
+            "n": 1,
+            "mae_days": 4.0,
+            "rmse_days": 4.0,
+            "bias_days": -4.0
+          },
+          "last_year": {
+            "n": 1,
+            "mae_days": 16.0,
+            "rmse_days": 16.0,
+            "bias_days": -16.0
+          },
+          "n_last_year_beats": 0,
+          "n": 1
+        }
+      },
+      "USW00093817": {
+        "name": "EVANSVILLE RGNL AP",
+        "station_id": "USW00093817",
+        "first_fall": {
+          "median": {
+            "n": 1,
+            "mae_days": 13.0,
+            "rmse_days": 13.0,
+            "bias_days": -13.0
+          },
+          "last_year": {
+            "n": 1,
+            "mae_days": 17.0,
+            "rmse_days": 17.0,
+            "bias_days": 17.0
+          },
+          "n_last_year_beats": 0,
+          "n": 1
+        },
+        "last_spring": {
+          "median": {
+            "n": 1,
+            "mae_days": 18.0,
+            "rmse_days": 18.0,
+            "bias_days": 18.0
+          },
+          "last_year": {
+            "n": 1,
+            "mae_days": 21.0,
+            "rmse_days": 21.0,
+            "bias_days": 21.0
+          },
+          "n_last_year_beats": 0,
+          "n": 1
+        }
+      },
+      "USW00093819": {
+        "name": "INDIANAPOLIS",
+        "station_id": "USW00093819",
+        "first_fall": {
+          "median": {
+            "n": 1,
+            "mae_days": 2.0,
+            "rmse_days": 2.0,
+            "bias_days": -2.0
+          },
+          "last_year": {
+            "n": 1,
+            "mae_days": 28.0,
+            "rmse_days": 28.0,
+            "bias_days": 28.0
+          },
+          "n_last_year_beats": 0,
+          "n": 1
+        },
+        "last_spring": {
+          "median": {
+            "n": 1,
+            "mae_days": 17.0,
+            "rmse_days": 17.0,
+            "bias_days": 17.0
+          },
+          "last_year": {
+            "n": 1,
+            "mae_days": 12.0,
+            "rmse_days": 12.0,
+            "bias_days": 12.0
+          },
+          "n_last_year_beats": 1,
+          "n": 1
+        }
+      }
+    },
+    "last_year_beats_both": false,
+    "last_year_loses_both": true,
+    "n": 8
+  },
+  "holdout_rows": [
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "first_fall",
+      "season_year": 2019,
+      "split": "holdout",
+      "obs": "2019-11-01",
+      "obs_yday": 305,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2018-10-16",
+      "last_year_noleap_doy": 289,
+      "err_median_days": -15,
+      "err_last_year_days": -16,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "first_fall",
+      "season_year": 2020,
+      "split": "holdout",
+      "obs": "2020-10-16",
+      "obs_yday": 290,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2019-11-01",
+      "last_year_noleap_doy": 305,
+      "err_median_days": 1,
+      "err_last_year_days": 16,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "first_fall",
+      "season_year": 2021,
+      "split": "holdout",
+      "obs": "2021-10-27",
+      "obs_yday": 300,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2020-10-16",
+      "last_year_noleap_doy": 289,
+      "err_median_days": -10,
+      "err_last_year_days": -11,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "first_fall",
+      "season_year": 2022,
+      "split": "holdout",
+      "obs": "2022-10-20",
+      "obs_yday": 293,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2021-10-27",
+      "last_year_noleap_doy": 300,
+      "err_median_days": -3,
+      "err_last_year_days": 7,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "first_fall",
+      "season_year": 2023,
+      "split": "holdout",
+      "obs": "2023-10-30",
+      "obs_yday": 303,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2022-10-20",
+      "last_year_noleap_doy": 293,
+      "err_median_days": -13,
+      "err_last_year_days": -10,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "first_fall",
+      "season_year": 2024,
+      "split": "holdout",
+      "obs": "2024-10-27",
+      "obs_yday": 301,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2023-10-30",
+      "last_year_noleap_doy": 303,
+      "err_median_days": -10,
+      "err_last_year_days": 3,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "last_spring",
+      "season_year": 2020,
+      "split": "holdout",
+      "obs": "2020-05-09",
+      "obs_yday": 130,
+      "median": "04-28",
+      "median_noleap_doy": 118,
+      "last_year": "2019-04-28",
+      "last_year_noleap_doy": 118,
+      "err_median_days": -11,
+      "err_last_year_days": -11,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "last_spring",
+      "season_year": 2021,
+      "split": "holdout",
+      "obs": "2021-05-13",
+      "obs_yday": 133,
+      "median": "04-28",
+      "median_noleap_doy": 118,
+      "last_year": "2020-05-09",
+      "last_year_noleap_doy": 129,
+      "err_median_days": -15,
+      "err_last_year_days": -4,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "last_spring",
+      "season_year": 2022,
+      "split": "holdout",
+      "obs": "2022-04-27",
+      "obs_yday": 117,
+      "median": "04-28",
+      "median_noleap_doy": 118,
+      "last_year": "2021-05-13",
+      "last_year_noleap_doy": 133,
+      "err_median_days": 1,
+      "err_last_year_days": 16,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "last_spring",
+      "season_year": 2023,
+      "split": "holdout",
+      "obs": "2023-04-27",
+      "obs_yday": 117,
+      "median": "04-28",
+      "median_noleap_doy": 118,
+      "last_year": "2022-04-27",
+      "last_year_noleap_doy": 117,
+      "err_median_days": 1,
+      "err_last_year_days": 0,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "last_spring",
+      "season_year": 2024,
+      "split": "holdout",
+      "obs": "2024-04-25",
+      "obs_yday": 116,
+      "median": "04-28",
+      "median_noleap_doy": 118,
+      "last_year": "2023-04-27",
+      "last_year_noleap_doy": 117,
+      "err_median_days": 3,
+      "err_last_year_days": 2,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "last_spring",
+      "season_year": 2025,
+      "split": "holdout",
+      "obs": "2025-04-16",
+      "obs_yday": 106,
+      "median": "04-28",
+      "median_noleap_doy": 118,
+      "last_year": "2024-04-25",
+      "last_year_noleap_doy": 115,
+      "err_median_days": 12,
+      "err_last_year_days": 9,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "first_fall",
+      "season_year": 2019,
+      "split": "holdout",
+      "obs": "2019-10-12",
+      "obs_yday": 285,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2018-10-16",
+      "last_year_noleap_doy": 289,
+      "err_median_days": 5,
+      "err_last_year_days": 4,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "first_fall",
+      "season_year": 2020,
+      "split": "holdout",
+      "obs": "2020-10-16",
+      "obs_yday": 290,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2019-10-12",
+      "last_year_noleap_doy": 285,
+      "err_median_days": 1,
+      "err_last_year_days": -4,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "first_fall",
+      "season_year": 2021,
+      "split": "holdout",
+      "obs": "2021-10-27",
+      "obs_yday": 300,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2020-10-16",
+      "last_year_noleap_doy": 289,
+      "err_median_days": -10,
+      "err_last_year_days": -11,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "first_fall",
+      "season_year": 2022,
+      "split": "holdout",
+      "obs": "2022-10-08",
+      "obs_yday": 281,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2021-10-27",
+      "last_year_noleap_doy": 300,
+      "err_median_days": 9,
+      "err_last_year_days": 19,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "first_fall",
+      "season_year": 2023,
+      "split": "holdout",
+      "obs": "2023-10-23",
+      "obs_yday": 296,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2022-10-08",
+      "last_year_noleap_doy": 281,
+      "err_median_days": -6,
+      "err_last_year_days": -15,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "first_fall",
+      "season_year": 2024,
+      "split": "holdout",
+      "obs": "2024-10-16",
+      "obs_yday": 290,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2023-10-23",
+      "last_year_noleap_doy": 296,
+      "err_median_days": 1,
+      "err_last_year_days": 7,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "last_spring",
+      "season_year": 2020,
+      "split": "holdout",
+      "obs": "2020-05-12",
+      "obs_yday": 133,
+      "median": "04-24",
+      "median_noleap_doy": 114,
+      "last_year": "2019-04-01",
+      "last_year_noleap_doy": 91,
+      "err_median_days": -18,
+      "err_last_year_days": -41,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "last_spring",
+      "season_year": 2021,
+      "split": "holdout",
+      "obs": "2021-05-01",
+      "obs_yday": 121,
+      "median": "04-24",
+      "median_noleap_doy": 114,
+      "last_year": "2020-05-12",
+      "last_year_noleap_doy": 132,
+      "err_median_days": -7,
+      "err_last_year_days": 11,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "last_spring",
+      "season_year": 2022,
+      "split": "holdout",
+      "obs": "2022-04-27",
+      "obs_yday": 117,
+      "median": "04-24",
+      "median_noleap_doy": 114,
+      "last_year": "2021-05-01",
+      "last_year_noleap_doy": 121,
+      "err_median_days": -3,
+      "err_last_year_days": 4,
+      "last_year_beats_median": false,
+      "complete_frac": 0.9933774834437086
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "last_spring",
+      "season_year": 2023,
+      "split": "holdout",
+      "obs": "2023-04-26",
+      "obs_yday": 116,
+      "median": "04-24",
+      "median_noleap_doy": 114,
+      "last_year": "2022-04-27",
+      "last_year_noleap_doy": 117,
+      "err_median_days": -2,
+      "err_last_year_days": 1,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "last_spring",
+      "season_year": 2024,
+      "split": "holdout",
+      "obs": "2024-04-25",
+      "obs_yday": 116,
+      "median": "04-24",
+      "median_noleap_doy": 114,
+      "last_year": "2023-04-26",
+      "last_year_noleap_doy": 116,
+      "err_median_days": -1,
+      "err_last_year_days": 1,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "last_spring",
+      "season_year": 2025,
+      "split": "holdout",
+      "obs": "2025-04-17",
+      "obs_yday": 107,
+      "median": "04-24",
+      "median_noleap_doy": 114,
+      "last_year": "2024-04-25",
+      "last_year_noleap_doy": 115,
+      "err_median_days": 7,
+      "err_last_year_days": 8,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "first_fall",
+      "season_year": 2019,
+      "split": "holdout",
+      "obs": "2019-10-31",
+      "obs_yday": 304,
+      "median": "10-22",
+      "median_noleap_doy": 295,
+      "last_year": "2018-10-21",
+      "last_year_noleap_doy": 294,
+      "err_median_days": -9,
+      "err_last_year_days": -10,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "first_fall",
+      "season_year": 2020,
+      "split": "holdout",
+      "obs": "2020-10-16",
+      "obs_yday": 290,
+      "median": "10-22",
+      "median_noleap_doy": 295,
+      "last_year": "2019-10-31",
+      "last_year_noleap_doy": 304,
+      "err_median_days": 6,
+      "err_last_year_days": 15,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "first_fall",
+      "season_year": 2021,
+      "split": "holdout",
+      "obs": "2021-11-03",
+      "obs_yday": 307,
+      "median": "10-22",
+      "median_noleap_doy": 295,
+      "last_year": "2020-10-16",
+      "last_year_noleap_doy": 289,
+      "err_median_days": -12,
+      "err_last_year_days": -18,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "first_fall",
+      "season_year": 2022,
+      "split": "holdout",
+      "obs": "2022-10-19",
+      "obs_yday": 292,
+      "median": "10-22",
+      "median_noleap_doy": 295,
+      "last_year": "2021-11-03",
+      "last_year_noleap_doy": 307,
+      "err_median_days": 3,
+      "err_last_year_days": 15,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "first_fall",
+      "season_year": 2023,
+      "split": "holdout",
+      "obs": "2023-10-30",
+      "obs_yday": 303,
+      "median": "10-22",
+      "median_noleap_doy": 295,
+      "last_year": "2022-10-19",
+      "last_year_noleap_doy": 292,
+      "err_median_days": -8,
+      "err_last_year_days": -11,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "first_fall",
+      "season_year": 2024,
+      "split": "holdout",
+      "obs": "2024-11-21",
+      "obs_yday": 326,
+      "median": "10-22",
+      "median_noleap_doy": 295,
+      "last_year": "2023-10-30",
+      "last_year_noleap_doy": 303,
+      "err_median_days": -30,
+      "err_last_year_days": -22,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "last_spring",
+      "season_year": 2020,
+      "split": "holdout",
+      "obs": "2020-05-09",
+      "obs_yday": 130,
+      "median": "04-14",
+      "median_noleap_doy": 104,
+      "last_year": "2019-04-01",
+      "last_year_noleap_doy": 91,
+      "err_median_days": -25,
+      "err_last_year_days": -38,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "last_spring",
+      "season_year": 2021,
+      "split": "holdout",
+      "obs": "2021-04-22",
+      "obs_yday": 112,
+      "median": "04-14",
+      "median_noleap_doy": 104,
+      "last_year": "2020-05-09",
+      "last_year_noleap_doy": 129,
+      "err_median_days": -8,
+      "err_last_year_days": 17,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "last_spring",
+      "season_year": 2022,
+      "split": "holdout",
+      "obs": "2022-04-19",
+      "obs_yday": 109,
+      "median": "04-14",
+      "median_noleap_doy": 104,
+      "last_year": "2021-04-22",
+      "last_year_noleap_doy": 112,
+      "err_median_days": -5,
+      "err_last_year_days": 3,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "last_spring",
+      "season_year": 2023,
+      "split": "holdout",
+      "obs": "2023-04-24",
+      "obs_yday": 114,
+      "median": "04-14",
+      "median_noleap_doy": 104,
+      "last_year": "2022-04-19",
+      "last_year_noleap_doy": 109,
+      "err_median_days": -10,
+      "err_last_year_days": -5,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "last_spring",
+      "season_year": 2024,
+      "split": "holdout",
+      "obs": "2024-04-06",
+      "obs_yday": 97,
+      "median": "04-14",
+      "median_noleap_doy": 104,
+      "last_year": "2023-04-24",
+      "last_year_noleap_doy": 114,
+      "err_median_days": 8,
+      "err_last_year_days": 18,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "last_spring",
+      "season_year": 2025,
+      "split": "holdout",
+      "obs": "2025-04-09",
+      "obs_yday": 99,
+      "median": "04-14",
+      "median_noleap_doy": 104,
+      "last_year": "2024-04-06",
+      "last_year_noleap_doy": 96,
+      "err_median_days": 5,
+      "err_last_year_days": -3,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "first_fall",
+      "season_year": 2019,
+      "split": "holdout",
+      "obs": "2019-10-31",
+      "obs_yday": 304,
+      "median": "10-27",
+      "median_noleap_doy": 300,
+      "last_year": "2018-10-21",
+      "last_year_noleap_doy": 294,
+      "err_median_days": -4,
+      "err_last_year_days": -10,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "first_fall",
+      "season_year": 2020,
+      "split": "holdout",
+      "obs": "2020-11-01",
+      "obs_yday": 306,
+      "median": "10-27",
+      "median_noleap_doy": 300,
+      "last_year": "2019-10-31",
+      "last_year_noleap_doy": 304,
+      "err_median_days": -5,
+      "err_last_year_days": -1,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "first_fall",
+      "season_year": 2021,
+      "split": "holdout",
+      "obs": "2021-11-03",
+      "obs_yday": 307,
+      "median": "10-27",
+      "median_noleap_doy": 300,
+      "last_year": "2020-11-01",
+      "last_year_noleap_doy": 305,
+      "err_median_days": -7,
+      "err_last_year_days": -2,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "first_fall",
+      "season_year": 2022,
+      "split": "holdout",
+      "obs": "2022-10-19",
+      "obs_yday": 292,
+      "median": "10-27",
+      "median_noleap_doy": 300,
+      "last_year": "2021-11-03",
+      "last_year_noleap_doy": 307,
+      "err_median_days": 8,
+      "err_last_year_days": 15,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "first_fall",
+      "season_year": 2023,
+      "split": "holdout",
+      "obs": "2023-10-31",
+      "obs_yday": 304,
+      "median": "10-27",
+      "median_noleap_doy": 300,
+      "last_year": "2022-10-19",
+      "last_year_noleap_doy": 292,
+      "err_median_days": -4,
+      "err_last_year_days": -12,
+      "last_year_beats_median": false,
+      "complete_frac": 0.9836065573770492
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "first_fall",
+      "season_year": 2024,
+      "split": "holdout",
+      "obs": "2024-11-26",
+      "obs_yday": 331,
+      "median": "10-27",
+      "median_noleap_doy": 300,
+      "last_year": "2023-10-31",
+      "last_year_noleap_doy": 304,
+      "err_median_days": -30,
+      "err_last_year_days": -26,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "last_spring",
+      "season_year": 2020,
+      "split": "holdout",
+      "obs": "2020-04-18",
+      "obs_yday": 109,
+      "median": "04-05",
+      "median_noleap_doy": 95,
+      "last_year": "2019-04-01",
+      "last_year_noleap_doy": 91,
+      "err_median_days": -13,
+      "err_last_year_days": -17,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "last_spring",
+      "season_year": 2021,
+      "split": "holdout",
+      "obs": "2021-04-22",
+      "obs_yday": 112,
+      "median": "04-05",
+      "median_noleap_doy": 95,
+      "last_year": "2020-04-18",
+      "last_year_noleap_doy": 108,
+      "err_median_days": -17,
+      "err_last_year_days": -4,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "last_spring",
+      "season_year": 2022,
+      "split": "holdout",
+      "obs": "2022-04-03",
+      "obs_yday": 93,
+      "median": "04-05",
+      "median_noleap_doy": 95,
+      "last_year": "2021-04-22",
+      "last_year_noleap_doy": 112,
+      "err_median_days": 2,
+      "err_last_year_days": 19,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "last_spring",
+      "season_year": 2023,
+      "split": "holdout",
+      "obs": "2023-04-24",
+      "obs_yday": 114,
+      "median": "04-05",
+      "median_noleap_doy": 95,
+      "last_year": "2022-04-03",
+      "last_year_noleap_doy": 93,
+      "err_median_days": -19,
+      "err_last_year_days": -21,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "last_spring",
+      "season_year": 2024,
+      "split": "holdout",
+      "obs": "2024-04-06",
+      "obs_yday": 97,
+      "median": "04-05",
+      "median_noleap_doy": 95,
+      "last_year": "2023-04-24",
+      "last_year_noleap_doy": 114,
+      "err_median_days": -1,
+      "err_last_year_days": 18,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "last_spring",
+      "season_year": 2025,
+      "split": "holdout",
+      "obs": "2025-04-08",
+      "obs_yday": 98,
+      "median": "04-05",
+      "median_noleap_doy": 95,
+      "last_year": "2024-04-06",
+      "last_year_noleap_doy": 96,
+      "err_median_days": -3,
+      "err_last_year_days": -2,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "first_fall",
+      "season_year": 2019,
+      "split": "holdout",
+      "obs": "2019-10-18",
+      "obs_yday": 291,
+      "median": "10-21",
+      "median_noleap_doy": 294,
+      "last_year": "2018-10-16",
+      "last_year_noleap_doy": 289,
+      "err_median_days": 3,
+      "err_last_year_days": -2,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "first_fall",
+      "season_year": 2020,
+      "split": "holdout",
+      "obs": "2020-10-16",
+      "obs_yday": 290,
+      "median": "10-21",
+      "median_noleap_doy": 294,
+      "last_year": "2019-10-18",
+      "last_year_noleap_doy": 291,
+      "err_median_days": 5,
+      "err_last_year_days": 2,
+      "last_year_beats_median": true,
+      "complete_frac": 0.9426229508196722
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "first_fall",
+      "season_year": 2021,
+      "split": "holdout",
+      "obs": "2021-10-27",
+      "obs_yday": 300,
+      "median": "10-21",
+      "median_noleap_doy": 294,
+      "last_year": "2020-10-16",
+      "last_year_noleap_doy": 289,
+      "err_median_days": -6,
+      "err_last_year_days": -11,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "first_fall",
+      "season_year": 2022,
+      "split": "holdout",
+      "obs": "2022-10-14",
+      "obs_yday": 287,
+      "median": "10-21",
+      "median_noleap_doy": 294,
+      "last_year": "2021-10-27",
+      "last_year_noleap_doy": 300,
+      "err_median_days": 7,
+      "err_last_year_days": 13,
+      "last_year_beats_median": false,
+      "complete_frac": 0.9836065573770492
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "first_fall",
+      "season_year": 2023,
+      "split": "holdout",
+      "obs": "2023-10-30",
+      "obs_yday": 303,
+      "median": "10-21",
+      "median_noleap_doy": 294,
+      "last_year": "2022-10-14",
+      "last_year_noleap_doy": 287,
+      "err_median_days": -9,
+      "err_last_year_days": -16,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "first_fall",
+      "season_year": 2024,
+      "split": "holdout",
+      "obs": "2024-10-17",
+      "obs_yday": 291,
+      "median": "10-21",
+      "median_noleap_doy": 294,
+      "last_year": "2023-10-30",
+      "last_year_noleap_doy": 303,
+      "err_median_days": 4,
+      "err_last_year_days": 13,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "last_spring",
+      "season_year": 2020,
+      "split": "holdout",
+      "obs": "2020-05-09",
+      "obs_yday": 130,
+      "median": "04-22",
+      "median_noleap_doy": 112,
+      "last_year": "2019-04-01",
+      "last_year_noleap_doy": 91,
+      "err_median_days": -17,
+      "err_last_year_days": -38,
+      "last_year_beats_median": false,
+      "complete_frac": 0.993421052631579
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "last_spring",
+      "season_year": 2021,
+      "split": "holdout",
+      "obs": "2021-04-22",
+      "obs_yday": 112,
+      "median": "04-22",
+      "median_noleap_doy": 112,
+      "last_year": "2020-05-09",
+      "last_year_noleap_doy": 129,
+      "err_median_days": 0,
+      "err_last_year_days": 17,
+      "last_year_beats_median": false,
+      "complete_frac": 0.9933774834437086
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "last_spring",
+      "season_year": 2022,
+      "split": "holdout",
+      "obs": "2022-04-27",
+      "obs_yday": 117,
+      "median": "04-22",
+      "median_noleap_doy": 112,
+      "last_year": "2021-04-22",
+      "last_year_noleap_doy": 112,
+      "err_median_days": -5,
+      "err_last_year_days": -5,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "last_spring",
+      "season_year": 2023,
+      "split": "holdout",
+      "obs": "2023-04-27",
+      "obs_yday": 117,
+      "median": "04-22",
+      "median_noleap_doy": 112,
+      "last_year": "2022-04-27",
+      "last_year_noleap_doy": 117,
+      "err_median_days": -5,
+      "err_last_year_days": 0,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "last_spring",
+      "season_year": 2024,
+      "split": "holdout",
+      "obs": "2024-04-25",
+      "obs_yday": 116,
+      "median": "04-22",
+      "median_noleap_doy": 112,
+      "last_year": "2023-04-27",
+      "last_year_noleap_doy": 117,
+      "err_median_days": -3,
+      "err_last_year_days": 2,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "last_spring",
+      "season_year": 2025,
+      "split": "holdout",
+      "obs": "2025-04-27",
+      "obs_yday": 117,
+      "median": "04-22",
+      "median_noleap_doy": 112,
+      "last_year": "2024-04-25",
+      "last_year_noleap_doy": 115,
+      "err_median_days": -5,
+      "err_last_year_days": -2,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    }
+  ],
+  "confirm_rows": [
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "first_fall",
+      "season_year": 2025,
+      "split": "confirm",
+      "obs": "2025-10-24",
+      "obs_yday": 297,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2024-10-27",
+      "last_year_noleap_doy": 300,
+      "err_median_days": -7,
+      "err_last_year_days": 3,
+      "last_year_beats_median": true,
+      "complete_frac": 0.9918032786885246
+    },
+    {
+      "station_id": "USW00014848",
+      "name": "S BEND AP",
+      "lat": 41.7072,
+      "lon": -86.3164,
+      "target": "last_spring",
+      "season_year": 2026,
+      "split": "confirm",
+      "obs": "2026-05-02",
+      "obs_yday": 122,
+      "median": "04-28",
+      "median_noleap_doy": 118,
+      "last_year": "2025-04-16",
+      "last_year_noleap_doy": 106,
+      "err_median_days": -4,
+      "err_last_year_days": -16,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "first_fall",
+      "season_year": 2025,
+      "split": "confirm",
+      "obs": "2025-10-24",
+      "obs_yday": 297,
+      "median": "10-17",
+      "median_noleap_doy": 290,
+      "last_year": "2024-10-16",
+      "last_year_noleap_doy": 289,
+      "err_median_days": -7,
+      "err_last_year_days": -8,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00014827",
+      "name": "FT WAYNE INTL AP",
+      "lat": 40.9725,
+      "lon": -85.2064,
+      "target": "last_spring",
+      "season_year": 2026,
+      "split": "confirm",
+      "obs": "2026-05-02",
+      "obs_yday": 122,
+      "median": "04-24",
+      "median_noleap_doy": 114,
+      "last_year": "2025-04-17",
+      "last_year_noleap_doy": 107,
+      "err_median_days": -8,
+      "err_last_year_days": -15,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "first_fall",
+      "season_year": 2025,
+      "split": "confirm",
+      "obs": "2025-10-24",
+      "obs_yday": 297,
+      "median": "10-22",
+      "median_noleap_doy": 295,
+      "last_year": "2024-11-21",
+      "last_year_noleap_doy": 325,
+      "err_median_days": -2,
+      "err_last_year_days": 28,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093819",
+      "name": "INDIANAPOLIS",
+      "lat": 39.7075,
+      "lon": -86.2803,
+      "target": "last_spring",
+      "season_year": 2026,
+      "split": "confirm",
+      "obs": "2026-03-28",
+      "obs_yday": 87,
+      "median": "04-14",
+      "median_noleap_doy": 104,
+      "last_year": "2025-04-09",
+      "last_year_noleap_doy": 99,
+      "err_median_days": 17,
+      "err_last_year_days": 12,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "first_fall",
+      "season_year": 2025,
+      "split": "confirm",
+      "obs": "2025-11-09",
+      "obs_yday": 313,
+      "median": "10-27",
+      "median_noleap_doy": 300,
+      "last_year": "2024-11-26",
+      "last_year_noleap_doy": 330,
+      "err_median_days": -13,
+      "err_last_year_days": 17,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00093817",
+      "name": "EVANSVILLE RGNL AP",
+      "lat": 38.0503,
+      "lon": -87.5147,
+      "target": "last_spring",
+      "season_year": 2026,
+      "split": "confirm",
+      "obs": "2026-03-18",
+      "obs_yday": 77,
+      "median": "04-05",
+      "median_noleap_doy": 95,
+      "last_year": "2025-04-08",
+      "last_year_noleap_doy": 98,
+      "err_median_days": 18,
+      "err_last_year_days": 21,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "first_fall",
+      "season_year": 2025,
+      "split": "confirm",
+      "obs": "2025-10-25",
+      "obs_yday": 298,
+      "median": "10-21",
+      "median_noleap_doy": 294,
+      "last_year": "2024-10-17",
+      "last_year_noleap_doy": 290,
+      "err_median_days": -4,
+      "err_last_year_days": -8,
+      "last_year_beats_median": false,
+      "complete_frac": 1.0
+    },
+    {
+      "station_id": "USW00004846",
+      "name": "VALPARAISO PORTER CO MUNI AP",
+      "lat": 41.4536,
+      "lon": -86.9981,
+      "target": "last_spring",
+      "season_year": 2026,
+      "split": "confirm",
+      "obs": "2026-05-02",
+      "obs_yday": 122,
+      "median": "04-22",
+      "median_noleap_doy": 112,
+      "last_year": "2025-04-27",
+      "last_year_noleap_doy": 117,
+      "err_median_days": -10,
+      "err_last_year_days": -5,
+      "last_year_beats_median": true,
+      "complete_frac": 1.0
+    }
+  ],
+  "medians": {
+    "USW00014848|first_fall": "1999-10-17",
+    "USW00014848|last_spring": "1999-04-28",
+    "USW00014827|first_fall": "1999-10-17",
+    "USW00014827|last_spring": "1999-04-24",
+    "USW00093819|first_fall": "1999-10-22",
+    "USW00093819|last_spring": "1999-04-14",
+    "USW00093817|first_fall": "1999-10-27",
+    "USW00093817|last_spring": "1999-04-05",
+    "USW00004846|first_fall": "1999-10-21",
+    "USW00004846|last_spring": "1999-04-22"
+  },
+  "confirm_in_train": false,
+  "confirm_in_median": false,
+  "random_split": false,
+  "fall_holdout_years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "spring_holdout_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "fall_train_years": "1991-2018",
+  "spring_train_years": "1991-2019",
+  "confirm_years": {
+    "first_fall": 2025,
+    "last_spring": 2026
+  },
+  "targets": [
+    "first_fall",
+    "last_spring"
+  ],
+  "fetch_meta": {
+    "n_stations": 5,
+    "n_rows": 797,
+    "product": "GHCND TMIN",
+    "units": "F",
+    "threshold_f": 32.0,
+    "used_optional": "USW00004846",
+    "cache_dir": "data/raw"
+  }
+}
