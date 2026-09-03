@@ -4,8 +4,6 @@ Does last year's first/last 32 °F date beat the 1991-2020 median date at held-o
 
 No. Locked `28941fb`. Last year is worse than the 1991-2020 median on both targets (11.7 vs 8.8 fall; 11.4 vs 8.2 spring). Counts of seasons where last year had the smaller absolute error (7/24 fall, 10/24 spring) are not the method. South Bend last spring 7.00 vs 7.17 is a wash on six seasons, not a northern win. Evansville loses both. Those rows stay in the station table.
 
-[![Open the research console](https://img.shields.io/badge/Open_the_research_console-2e7d32?style=for-the-badge)](https://martialsystems.github.io/indiana_wx_pages/)
-
 Holdout n=24 station-seasons per target on the four cores (fall 2019-2024, spring 2020-2025). Train: fall 1991-2018 and spring 1991-2019. Confirmation fall 2025 / spring 2026 is out of train and out of the median.
 
 ![Figure 1. Holdout scatter](logs/in_live/scatter.png)
@@ -66,3 +64,5 @@ Empty GHCND TMIN for a required core stops (`run_live.py` exit 2). Two figures m
 | [CHECKLIST.md](CHECKLIST.md) | Operator list |
 | `src/frzdate/` | GHCND TMIN, first/last 32 °F, median, last year, figures |
 | `freezeforge/` | GraphForge pin |
+
+Research index: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef64312f3
