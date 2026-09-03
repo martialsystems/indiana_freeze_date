@@ -1,6 +1,6 @@
 # Indiana research
 
-The readable index is the gist: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef64312f3
+[![Open the research console](https://img.shields.io/badge/Open_the_research_console-2e7d32?style=for-the-badge)](https://martialsystems.github.io/indiana_wx_pages/)
 
 This tree is the Temp lane: first/last 32 °F dates at Indiana GHCND cores vs the 1991-2020 median and last year.
 
