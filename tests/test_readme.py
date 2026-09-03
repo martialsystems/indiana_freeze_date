@@ -13,12 +13,16 @@ def test_readme_opens_with_the_question() -> None:
     body = "\n".join(text.splitlines()[1:]).lstrip()
     assert body.startswith(QUESTION)
     assert "1991-2020" in text
-    assert "11.67" in text
-    assert "8.75" in text
-    assert "11.38" in text
-    assert "8.21" in text
+    assert "`28941fb`" in text
+    assert "11.7 vs 8.8" in text
+    assert "11.4 vs 8.2" in text
     assert "7.00" in text
     assert "7.17" in text
+    assert "wash on six seasons" in text
+    assert "not a northern win" in text
+    assert "Evansville loses both" in text
+    assert "not the method" in text
+    assert "Last year better" not in text
     assert "USW00014848" in text
     assert "USW00004846" in text
     assert "USC00125604" in text

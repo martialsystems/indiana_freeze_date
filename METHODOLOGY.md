@@ -41,7 +41,7 @@ Confirmation: fall 2025 and spring 2026, out of train and out of the median.
 
 ## Metrics
 
-Lead with MAE in days vs the median. RMSE second. Count how often last year beats the median on absolute error. Per-station table required.
+Lead with MAE in days vs the median. RMSE second. Per-station table required. A 7/24 last-year-better count is not the method.
 
 ## Figures
 
@@ -50,4 +50,4 @@ Lead with MAE in days vs the median. RMSE second. Count how often last year beat
 
 ## Live lock
 
-Four cores, holdout n=24 per target. First fall MAE: median 8.75, last year 11.67. Last spring MAE: median 8.21, last year 11.38. Last year loses both. South Bend last spring is 7.00 vs 7.17; that row stays in the station table. Confirmation fall 2025 / spring 2026 does not set the median. Valparaiso TMIN is the optional fifth. Michigan City TMIN is thin.
+Locked `28941fb`. Four cores, holdout n=24 per target. Last year is worse than the 1991-2020 median on both targets (11.7 vs 8.8 fall; 11.4 vs 8.2 spring). South Bend last spring 7.00 vs 7.17 is a wash on six seasons, not a northern win. Evansville loses both. Those rows stay in the station table. Confirmation fall 2025 / spring 2026 does not set the median. Valparaiso TMIN is the optional fifth. Michigan City TMIN is thin.

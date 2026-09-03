@@ -2,9 +2,7 @@
 
 Does last year's first/last 32 °F date beat the 1991-2020 median date at held-out Indiana GHCND cores?
 
-No. Holdout MAE is 11.67 days for last year against 8.75 for the 1991-2020 median on first fall 32 °F, and 11.38 against 8.21 on last spring 32 °F. Last year beats the median on 7 of 24 fall rows and 10 of 24 spring rows. RMSE goes the same way (13.24 vs 11.46 fall, 15.68 vs 10.55 spring). That no is the product.
-
-At South Bend last spring, last year MAE is 7.00 days vs median 7.17 (4 of 6 seasons). First fall at South Bend still loses (10.50 vs 8.67). Evansville last year loses both targets. The South Bend spring edge stays in the per-station table; it is not a statewide last-year win.
+No. Locked `28941fb`. Last year is worse than the 1991-2020 median on both targets (11.7 vs 8.8 fall; 11.4 vs 8.2 spring). Counts of seasons where last year had the smaller absolute error (7/24 fall, 10/24 spring) are not the method. South Bend last spring 7.00 vs 7.17 is a wash on six seasons, not a northern win. Evansville loses both. Those rows stay in the station table.
 
 Research index: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef64312f3
 
@@ -22,23 +20,23 @@ Figure 2. Holdout MAE in days. Median vs last year. Days of error, not a frost w
 
 Locked from `logs/in_live/stage_c_report.json`. Days. Four cores.
 
-| Target | Median MAE | Last year MAE | Median RMSE | Last year RMSE | Last year better |
-|--------|-----------:|--------------:|------------:|---------------:|-----------------:|
-| First fall 32 °F | 8.75 | 11.67 | 11.46 | 13.24 | 7 / 24 |
-| Last spring 32 °F | 8.21 | 11.38 | 10.55 | 15.68 | 10 / 24 |
+| Target | Median MAE | Last year MAE | Median RMSE | Last year RMSE |
+|--------|-----------:|--------------:|------------:|---------------:|
+| First fall 32 °F | 8.75 | 11.67 | 11.46 | 13.24 |
+| Last spring 32 °F | 8.21 | 11.38 | 10.55 | 15.68 |
 
 ### Per station
 
-| Station | Target | Median MAE | Last year MAE | Last year better |
-|---------|--------|-----------:|--------------:|-----------------:|
-| South Bend `USW00014848` | First fall | 8.67 | 10.50 | 2 / 6 |
-| South Bend `USW00014848` | Last spring | 7.17 | 7.00 | 4 / 6 |
-| Fort Wayne `USW00014827` | First fall | 5.33 | 10.00 | 1 / 6 |
-| Fort Wayne `USW00014827` | Last spring | 6.33 | 11.00 | 1 / 6 |
-| Indianapolis `USW00093819` | First fall | 11.33 | 15.17 | 1 / 6 |
-| Indianapolis `USW00093819` | Last spring | 10.17 | 14.00 | 3 / 6 |
-| Evansville `USW00093817` | First fall | 9.67 | 11.00 | 3 / 6 |
-| Evansville `USW00093817` | Last spring | 9.17 | 13.50 | 2 / 6 |
+| Station | Target | Median MAE | Last year MAE |
+|---------|--------|-----------:|--------------:|
+| South Bend `USW00014848` | First fall | 8.67 | 10.50 |
+| South Bend `USW00014848` | Last spring | 7.17 | 7.00 |
+| Fort Wayne `USW00014827` | First fall | 5.33 | 10.00 |
+| Fort Wayne `USW00014827` | Last spring | 6.33 | 11.00 |
+| Indianapolis `USW00093819` | First fall | 11.33 | 15.17 |
+| Indianapolis `USW00093819` | Last spring | 10.17 | 14.00 |
+| Evansville `USW00093817` | First fall | 9.67 | 11.00 |
+| Evansville `USW00093817` | Last spring | 9.17 | 13.50 |
 
 Train-era median dates (month-day): South Bend 17 Oct / 28 Apr, Fort Wayne 17 Oct / 24 Apr, Indianapolis 22 Oct / 14 Apr, Evansville 27 Oct / 5 Apr.
 
