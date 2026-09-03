@@ -3,7 +3,7 @@
 from pathlib import Path
 
 from frzdate.claims import scan_text
-from frzdate.config import INDEX_GIST, QUESTION
+from frzdate.config import QUESTION
 
 REPO = Path(__file__).resolve().parents[1]
 
@@ -26,7 +26,8 @@ def test_readme_opens_with_the_question() -> None:
     assert "USW00014848" in text
     assert "USW00004846" in text
     assert "USC00125604" in text
-    assert INDEX_GIST.split("/")[-1] in text
+    assert "Open_the_research_console-2e7d32" in text
+    assert "martialsystems.github.io/indiana_wx_pages" in text
     assert "scatter.png" in text
     assert "mae_bars.png" in text
     assert scan_text(text) == []
