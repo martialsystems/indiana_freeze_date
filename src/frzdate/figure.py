@@ -25,6 +25,17 @@ from frzdate.errors import FigureCapError
 _TARGET_TITLE = {FIRST_FALL: "First fall 32 F", LAST_SPRING: "Last spring 32 F"}
 
 
+def bar_station_labels(by_st: dict[str, Any]) -> tuple[list[str], list[str]]:
+    """City names from CORE_STATIONS. GHCND names like FT WAYNE INTL AP overlap."""
+    order: list[str] = []
+    labels: list[str] = []
+    for sid, city in CORE_STATIONS:
+        if sid in by_st:
+            order.append(sid)
+            labels.append(city)
+    return order, labels
+
+
 def _cap(n: int) -> None:
     if n > MAX_FIGURES:
         raise FigureCapError(f"this tree stops at {MAX_FIGURES} figures")
@@ -67,35 +78,43 @@ def write_scatter(dest: Path, *, fit: dict[str, Any], title: str, subtitle: str)
     return dest
 
 
-def write_bars(dest: Path, *, fit: dict[str, Any], title: str, subtitle: str) -> Path:
-    require_clean(title, source="fig2_title")
-    require_clean(subtitle, source="fig2_sub")
+def draw_bars(fit: dict[str, Any], *, title: str, subtitle: str):
+    """Build the MAE bar figure. Caller saves or inspects tick boxes."""
     import matplotlib
 
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
     by_st = fit["holdout_cores"]["by_station"]
-    order = [sid for sid, _ in CORE_STATIONS if sid in by_st]
-    labels = [by_st[sid]["name"] for sid in order]
+    order, labels = bar_station_labels(by_st)
     x = np.arange(len(order), dtype=float)
     width = 0.35
-    fig, axes = plt.subplots(1, 2, figsize=(9.2, 4.6), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(9.2, 5.1), sharey=True)
     for ax, tgt in zip(axes, (FIRST_FALL, LAST_SPRING)):
         med = [by_st[sid][tgt]["median"]["mae_days"] for sid in order]
         ly = [by_st[sid][tgt]["last_year"]["mae_days"] for sid in order]
         ax.bar(x - width / 2, med, width, color="#64748b", label="1991-2020 median")
         ax.bar(x + width / 2, ly, width, color="#b45309", label="last year")
         ax.set_xticks(x)
-        ax.set_xticklabels(labels, fontsize=8)
+        ax.set_xticklabels(labels, fontsize=8, rotation=28, ha="right")
         ax.set_title(_TARGET_TITLE[tgt], fontsize=10)
         ax.set_ylabel("MAE (days)")
         ax.legend(fontsize=7, loc="upper right")
+        ax.tick_params(axis="x", pad=2)
     fig.suptitle(title, fontsize=11)
+    fig.subplots_adjust(bottom=0.28, top=0.86, wspace=0.18)
+    fig.text(0.5, 0.03, subtitle, ha="center", fontsize=8)
+    return fig
+
+
+def write_bars(dest: Path, *, fit: dict[str, Any], title: str, subtitle: str) -> Path:
+    require_clean(title, source="fig2_title")
+    require_clean(subtitle, source="fig2_sub")
+    import matplotlib.pyplot as plt
+
+    fig = draw_bars(fit, title=title, subtitle=subtitle)
     dest.parent.mkdir(parents=True, exist_ok=True)
-    fig.subplots_adjust(bottom=0.20, top=0.86, wspace=0.18)
-    fig.text(0.5, 0.04, subtitle, ha="center", fontsize=8)
-    fig.savefig(dest, dpi=130, bbox_inches="tight", pad_inches=0.18)
+    fig.savefig(dest, dpi=130, bbox_inches="tight", pad_inches=0.22)
     plt.close(fig)
     return dest
 
