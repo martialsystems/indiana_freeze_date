@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -53,9 +54,10 @@ def write_scatter(dest: Path, *, fit: dict[str, Any], title: str, subtitle: str)
     fig, axes = plt.subplots(1, 2, figsize=(9.2, 4.6))
     for ax, tgt in zip(axes, (FIRST_FALL, LAST_SPRING)):
         sub = [r for r in rows if r["target"] == tgt]
-        obs = np.array([noleap_doy(r["_obs_date"]) for r in sub], dtype=float)
-        med = np.array([noleap_doy(r["_median_date"]) for r in sub], dtype=float)
-        ly = np.array([noleap_doy(r["_last_date"]) for r in sub], dtype=float)
+        triples = [_scatter_doys(r) for r in sub]
+        obs = np.array([t[0] for t in triples], dtype=float)
+        med = np.array([t[1] for t in triples], dtype=float)
+        ly = np.array([t[2] for t in triples], dtype=float)
         ax.scatter(obs, med, s=28, c="#64748b", marker="o", label="1991-2020 median", zorder=2)
         ax.scatter(obs, ly, s=28, c="#b45309", marker="x", label="last year", zorder=3)
         if obs.size:
@@ -78,6 +80,35 @@ def write_scatter(dest: Path, *, fit: dict[str, Any], title: str, subtitle: str)
     return dest
 
 
+def _fmt_mae(v: float) -> str:
+    return f"{float(v):.1f}"
+
+
+def _to_doy(v: Any) -> float:
+    if isinstance(v, date):
+        return float(noleap_doy(v))
+    s = str(v)
+    parts = s.split("-")
+    if len(parts) == 3 and len(parts[0]) == 4:
+        return float(noleap_doy(date(int(parts[0]), int(parts[1]), int(parts[2]))))
+    if len(parts) == 2:
+        return float(noleap_doy(date(1999, int(parts[0]), int(parts[1]))))
+    return float(v)
+
+
+def _scatter_doys(row: dict[str, Any]) -> tuple[float, float, float]:
+    if "_obs_date" in row:
+        return (
+            float(noleap_doy(row["_obs_date"])),
+            float(noleap_doy(row["_median_date"])),
+            float(noleap_doy(row["_last_date"])),
+        )
+    obs = float(row["obs_yday"]) if "obs_yday" in row else _to_doy(row["obs"])
+    med = float(row["median_noleap_doy"]) if "median_noleap_doy" in row else _to_doy(row["median"])
+    ly = float(row["last_year_noleap_doy"]) if "last_year_noleap_doy" in row else _to_doy(row["last_year"])
+    return obs, med, ly
+
+
 def draw_bars(fit: dict[str, Any], *, title: str, subtitle: str):
     """Build the MAE bar figure. Caller saves or inspects tick boxes."""
     import matplotlib
@@ -90,17 +121,26 @@ def draw_bars(fit: dict[str, Any], *, title: str, subtitle: str):
     x = np.arange(len(order), dtype=float)
     width = 0.35
     fig, axes = plt.subplots(1, 2, figsize=(9.2, 5.1), sharey=True)
-    for ax, tgt in zip(axes, (FIRST_FALL, LAST_SPRING)):
+    hi = 1.0
+    for tgt in (FIRST_FALL, LAST_SPRING):
         med = [by_st[sid][tgt]["median"]["mae_days"] for sid in order]
         ly = [by_st[sid][tgt]["last_year"]["mae_days"] for sid in order]
-        ax.bar(x - width / 2, med, width, color="#64748b", label="1991-2020 median")
-        ax.bar(x + width / 2, ly, width, color="#b45309", label="last year")
+        hi = max(hi, max(med, default=0.0), max(ly, default=0.0))
+    for i, (ax, tgt) in enumerate(zip(axes, (FIRST_FALL, LAST_SPRING))):
+        med = [by_st[sid][tgt]["median"]["mae_days"] for sid in order]
+        ly = [by_st[sid][tgt]["last_year"]["mae_days"] for sid in order]
+        c0 = ax.bar(x - width / 2, med, width, color="#64748b", label="1991-2020 median")
+        c1 = ax.bar(x + width / 2, ly, width, color="#b45309", label="last year")
+        ax.bar_label(c0, labels=[_fmt_mae(v) for v in med], fontsize=6, padding=1)
+        ax.bar_label(c1, labels=[_fmt_mae(v) for v in ly], fontsize=6, padding=1)
         ax.set_xticks(x)
         ax.set_xticklabels(labels, fontsize=8, rotation=28, ha="right")
         ax.set_title(_TARGET_TITLE[tgt], fontsize=10)
         ax.set_ylabel("MAE (days)")
-        ax.legend(fontsize=7, loc="upper right")
+        if i == 1:
+            ax.legend(fontsize=7, loc="upper right")
         ax.tick_params(axis="x", pad=2)
+        ax.set_ylim(0, hi * 1.28)
     fig.suptitle(title, fontsize=11)
     fig.subplots_adjust(bottom=0.28, top=0.86, wspace=0.18)
     fig.text(0.5, 0.03, subtitle, ha="center", fontsize=8)
